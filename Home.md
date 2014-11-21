@@ -10,9 +10,9 @@ brew install hg
 ```
 mkdir ~/go
 
-echo 'export GOPATH=~/go' >> ~.bash_profile
-echo 'export PATH=$PATH:/usr/local/opt/go/libexec/bin' >> ~.bash_profile
-echo 'export PATH=$PATH:$GOPATH/bin' >> ~.bash_profile
+echo 'export GOPATH=~/go' >> ~/.bash_profile
+echo 'export PATH=$PATH:/usr/local/opt/go/libexec/bin' >> ~/.bash_profile
+echo 'export PATH=$PATH:$GOPATH/bin' >> ~/.bash_profile
 ```
 
 ### Build hdfs
