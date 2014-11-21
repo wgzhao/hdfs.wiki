@@ -7,7 +7,7 @@
 $ go get github.com/colinmarc/hdfs
 ```
 
- - Add the following lines to your `~/.profile`, after wherever you set up your $GOPATH:
+ - Add the following lines to your `~/.profile`, after wherever you set up your `$GOPATH`:
 
 ```shell
 source $GOPATH/src/github.com/colinmarc/hdfs/cmd/hdfs/bash_completion
