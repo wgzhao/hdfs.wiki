@@ -30,3 +30,9 @@ The executive should be in ~/go/bin
 ```
 hdfs ls -la /
 ```
+
+### Set namenode
+We use cdh5 so I put this into my ~/.bash_profile
+```
+export HADOOP_NAMENODE=hdfs_node.company.com:8020
+```
