@@ -18,12 +18,10 @@ echo 'export PATH=$PATH:$GOPATH/bin' >> ~/.bash_profile
 ### Build hdfs
 ```
 cd ~/go
-mkdir -p src/github.com
 
-cd src/github.com
-git clone git@github.com:colinmarc/hdfs.git colinmarc/hdfs
+go get github.com/colinmarc/hdfs
 
-cd colinmarc/hdfs
+cd src/github.com/colinmarc/hdfs
 make install
 ```
 
