@@ -14,8 +14,8 @@ source $GOPATH/src/github.com/colinmarc/hdfs/cmd/hdfs/bash_completion
 HADOOP_NAMENODE="namenode.address:8020"
 ```
 
-4. Test it out:
+4. In another new shell, test it out:
 
 ```shell
-hdfs ls /
+$ hdfs ls /
 ```
